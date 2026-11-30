@@ -16,6 +16,9 @@
     {"id": "mayahamdy","name": "Maya Hamdy","decision_url": "https://raw.githubusercontent.com/mayahamdy/ensim-trader-mayahamdy/refs/heads/master/decision.json"},
     {"id": "hendzormati","name": "Hend Zormati","decision_url": "https://raw.githubusercontent.com/Business-Intelligence-26/ensim-trader-hend/main/decision.json"},
     {"id": "e2606220" , "name": "Oumayma Brahmi", "decision_url": "https://raw.githubusercontent.com/OumaimaBrahmi22/ensim-trader-oumaima/main/decision.json"},
+    {"id": "baha_affes", "name": "Baha Eddine Affes", "decision_url": "https://raw.githubusercontent.com/AFFES-BI/ensim-trader-baha/main/decision.json"},
+    {"id": "omar-elmoujahid", "name": "Omar El-Moujahid", "decision_url": "https://raw.githubusercontent.com/omar-el-moujahid/ensim-trader-elmoujahidomar/main/decision.json"},
+    {"id": "adamhassen", "name": "Adam Hassen", "decision_url": "https://raw.githubusercontent.com/adam-hassen/ensim-trader-adam/main/decision.json"},
     {"id":"aziz","name":"Bel Hadj Salah","decision_url":"https://raw.githubusercontent.com/mohamedazizbhs/ensim-trader-aziz/main/decision.json"}
   ]
 }
