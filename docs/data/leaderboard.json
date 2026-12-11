@@ -1,106 +1,94 @@
 {
-  "generated_at": "2026-12-10T21:45:11Z",
+  "generated_at": "2026-12-11T11:18:39Z",
   "leaderboard": [
     {
       "id": "taharachedi",
       "name": "Taha Rachedi",
-      "total_value": 22345.75,
+      "total_value": 22321.95,
       "baseline": false
     },
     {
       "id": "gaspard",
       "name": "Gaspard Bourdas Rougeault",
-      "total_value": 21701.84,
+      "total_value": 21658.13,
       "baseline": false
     },
     {
       "id": "mayahamdy",
       "name": "Maya Hamdy",
-      "total_value": 20332.28,
+      "total_value": 20352.76,
       "baseline": false
     },
     {
       "id": "molivier",
       "name": "Mateo Olivier",
-      "total_value": 20064.54,
+      "total_value": 20007.12,
       "baseline": false
     },
     {
       "id": "paul_transon",
       "name": "Paul Transon",
-      "total_value": 19944.61,
+      "total_value": 19941.98,
       "baseline": false
     },
     {
       "id": "baha_affes",
       "name": "Baha Eddine Affes",
-      "total_value": 19916.45,
+      "total_value": 19929.48,
       "baseline": false
     },
     {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
-      "total_value": 19831.72,
+      "total_value": 19802.99,
       "baseline": false
     },
     {
       "id": "franck",
       "name": "Franck Nana Talom",
-      "total_value": 19263.85,
+      "total_value": 19006.59,
       "baseline": false
     },
     {
       "id": "eric-lefebvre",
       "name": "Eric Lefebvre",
-      "total_value": 19196.31,
-      "baseline": false
-    },
-    {
-      "id": "e2606220",
-      "name": "Oumayma Brahmi",
-      "total_value": 19013.21,
+      "total_value": 18974.99,
       "baseline": false
     },
     {
       "id": "clement",
       "name": "Clement Moquereau",
-      "total_value": 18970.69,
+      "total_value": 18741.54,
+      "baseline": false
+    },
+    {
+      "id": "e2606220",
+      "name": "Oumayma Brahmi",
+      "total_value": 18691.21,
       "baseline": false
     },
     {
       "id": "salmazaime",
       "name": "Salma Zaime",
-      "total_value": 18824.34,
+      "total_value": 18406.45,
       "baseline": false
     },
     {
       "id": "omar-elmoujahid",
       "name": "Omar El-Moujahid",
-      "total_value": 18659.27,
+      "total_value": 18351.88,
       "baseline": false
     },
     {
       "id": "adamhassen",
       "name": "Adam Hassen",
-      "total_value": 18510.36,
+      "total_value": 18257.08,
       "baseline": false
     },
     {
       "id": "aziz",
       "name": "Bel Hadj Salah",
-      "total_value": 18201.38,
-      "baseline": false
-    },
-    {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
-      "total_value": 18082.09,
-      "baseline": false
-    },
-    {
-      "id": "lodesthard",
-      "name": "Gabriel Brault",
-      "total_value": 18039.94,
+      "total_value": 18143.84,
       "baseline": false
     },
     {
@@ -110,33 +98,45 @@
       "baseline": true
     },
     {
+      "id": "lodesthard",
+      "name": "Gabriel Brault",
+      "total_value": 17810.91,
+      "baseline": false
+    },
+    {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "total_value": 17590.64,
+      "baseline": false
+    },
+    {
       "id": "tester",
       "name": "ENSIM tester",
-      "total_value": 17764.78,
+      "total_value": 17583.36,
       "baseline": false
     },
     {
       "id": "hendzormati",
       "name": "Hend Zormati",
-      "total_value": 17648.34,
+      "total_value": 17206.65,
       "baseline": false
     },
     {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
-      "total_value": 17513.13,
+      "total_value": 17179.69,
       "baseline": false
     },
     {
       "id": "random_buyer",
       "name": "random_buyer",
-      "total_value": 17495.64,
+      "total_value": 17074.35,
       "baseline": true
     },
     {
       "id": "random_trader",
       "name": "random_trader",
-      "total_value": 17271.16,
+      "total_value": 16825.61,
       "baseline": true
     }
   ]
