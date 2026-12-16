@@ -1,113 +1,131 @@
 {
-  "generated_at": "2026-12-16T17:43:32Z",
+  "generated_at": "2026-12-16T23:41:27Z",
   "leaderboard": [
     {
       "id": "taharachedi",
       "name": "Taha Rachedi",
-      "total_value": 22705.44,
+      "total_value": 22882.17,
       "baseline": false
     },
     {
       "id": "gaspard",
       "name": "Gaspard Bourdas Rougeault",
-      "total_value": 22224.76,
+      "total_value": 22427.09,
       "baseline": false
     },
     {
       "id": "mayahamdy",
       "name": "Maya Hamdy",
-      "total_value": 20867.44,
+      "total_value": 21008.78,
       "baseline": false
     },
     {
       "id": "paul_transon",
       "name": "Paul Transon",
-      "total_value": 20505.82,
+      "total_value": 20684.65,
       "baseline": false
     },
     {
       "id": "baha_affes",
       "name": "Baha Eddine Affes",
-      "total_value": 20319.15,
+      "total_value": 20452.87,
       "baseline": false
     },
     {
       "id": "molivier",
       "name": "Mateo Olivier",
-      "total_value": 20308.93,
-      "baseline": false
-    },
-    {
-      "id": "joel",
-      "name": "Joel Tchinda Tapa",
-      "total_value": 20127.72,
+      "total_value": 20438.61,
       "baseline": false
     },
     {
       "id": "eric-lefebvre",
       "name": "Eric Lefebvre",
-      "total_value": 19911.27,
+      "total_value": 20248.74,
+      "baseline": false
+    },
+    {
+      "id": "joel",
+      "name": "Joel Tchinda Tapa",
+      "total_value": 20241.14,
       "baseline": false
     },
     {
       "id": "franck",
       "name": "Franck Nana Talom",
-      "total_value": 19900.76,
+      "total_value": 20122.53,
       "baseline": false
     },
     {
       "id": "salmazaime",
       "name": "Salma Zaime",
-      "total_value": 19426.51,
+      "total_value": 19670.38,
       "baseline": false
     },
     {
       "id": "e2606220",
       "name": "Oumayma Brahmi",
-      "total_value": 19200.02,
-      "baseline": false
-    },
-    {
-      "id": "clement",
-      "name": "Clement Moquereau",
-      "total_value": 19166.37,
+      "total_value": 19442.16,
       "baseline": false
     },
     {
       "id": "omar-elmoujahid",
       "name": "Omar El-Moujahid",
-      "total_value": 19147.29,
+      "total_value": 19397.23,
+      "baseline": false
+    },
+    {
+      "id": "clement",
+      "name": "Clement Moquereau",
+      "total_value": 19309.38,
       "baseline": false
     },
     {
       "id": "adamhassen",
       "name": "Adam Hassen",
-      "total_value": 18900.6,
+      "total_value": 19065.44,
       "baseline": false
     },
     {
       "id": "lodesthard",
       "name": "Gabriel Brault",
-      "total_value": 18761.86,
-      "baseline": false
-    },
-    {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
-      "total_value": 18242.15,
+      "total_value": 18810.12,
       "baseline": false
     },
     {
       "id": "tester",
       "name": "ENSIM tester",
-      "total_value": 18210.32,
+      "total_value": 18341.51,
+      "baseline": false
+    },
+    {
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
+      "total_value": 18237.71,
       "baseline": false
     },
     {
       "id": "ismail_achibat",
       "name": "Ismail Achibat",
-      "total_value": 18066.77,
+      "total_value": 18235.07,
       "baseline": false
+    },
+    {
+      "id": "random_trader",
+      "name": "random_trader",
+      "total_value": 18168.53,
+      "baseline": true
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
+      "total_value": 18148.99,
+      "baseline": false
+    },
+    {
+      "id": "random_buyer",
+      "name": "random_buyer",
+      "total_value": 18065.19,
+      "baseline": true
     },
     {
       "id": "random_seller",
@@ -116,27 +134,9 @@
       "baseline": true
     },
     {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
-      "total_value": 17939.48,
-      "baseline": false
-    },
-    {
-      "id": "random_trader",
-      "name": "random_trader",
-      "total_value": 17859.3,
-      "baseline": true
-    },
-    {
-      "id": "random_buyer",
-      "name": "random_buyer",
-      "total_value": 17859.13,
-      "baseline": true
-    },
-    {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
-      "total_value": 17768.41,
+      "total_value": 17899.18,
       "baseline": false
     }
   ]
