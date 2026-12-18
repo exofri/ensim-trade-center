@@ -1,125 +1,125 @@
 {
-  "generated_at": "2026-12-18T14:35:32Z",
+  "generated_at": "2026-12-18T19:25:34Z",
   "leaderboard": [
     {
       "id": "taharachedi",
       "name": "Taha Rachedi",
-      "total_value": 23474.01,
+      "total_value": 23360.67,
       "baseline": false
     },
     {
       "id": "gaspard",
       "name": "Gaspard Bourdas Rougeault",
-      "total_value": 23213.79,
+      "total_value": 23179.39,
       "baseline": false
     },
     {
       "id": "mayahamdy",
       "name": "Maya Hamdy",
-      "total_value": 21636.39,
+      "total_value": 21639.17,
       "baseline": false
     },
     {
       "id": "paul_transon",
       "name": "Paul Transon",
-      "total_value": 21433.43,
+      "total_value": 21371.08,
       "baseline": false
     },
     {
       "id": "eric-lefebvre",
       "name": "Eric Lefebvre",
-      "total_value": 21291.31,
+      "total_value": 21233.58,
       "baseline": false
     },
     {
       "id": "baha_affes",
       "name": "Baha Eddine Affes",
-      "total_value": 21022.76,
+      "total_value": 20965.81,
       "baseline": false
     },
     {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
-      "total_value": 20759.98,
+      "total_value": 20759.1,
       "baseline": false
     },
     {
       "id": "molivier",
       "name": "Mateo Olivier",
-      "total_value": 20525.73,
-      "baseline": false
-    },
-    {
-      "id": "franck",
-      "name": "Franck Nana Talom",
-      "total_value": 20253.02,
+      "total_value": 20364.49,
       "baseline": false
     },
     {
       "id": "e2606220",
       "name": "Oumayma Brahmi",
-      "total_value": 20212.64,
+      "total_value": 20142.05,
+      "baseline": false
+    },
+    {
+      "id": "franck",
+      "name": "Franck Nana Talom",
+      "total_value": 20046.03,
       "baseline": false
     },
     {
       "id": "omar-elmoujahid",
       "name": "Omar El-Moujahid",
-      "total_value": 20009.75,
+      "total_value": 19896.8,
       "baseline": false
     },
     {
       "id": "salmazaime",
       "name": "Salma Zaime",
-      "total_value": 19913.37,
+      "total_value": 19705.15,
       "baseline": false
     },
     {
       "id": "clement",
       "name": "Clement Moquereau",
-      "total_value": 19455.39,
-      "baseline": false
-    },
-    {
-      "id": "adamhassen",
-      "name": "Adam Hassen",
-      "total_value": 19161.25,
+      "total_value": 19298.77,
       "baseline": false
     },
     {
       "id": "random_trader",
       "name": "random_trader",
-      "total_value": 19042.48,
+      "total_value": 19035.4,
       "baseline": true
     },
     {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
-      "total_value": 18437.75,
-      "baseline": false
-    },
-    {
-      "id": "ismail_achibat",
-      "name": "Ismail Achibat",
-      "total_value": 18434.12,
+      "id": "adamhassen",
+      "name": "Adam Hassen",
+      "total_value": 19003.8,
       "baseline": false
     },
     {
       "id": "tester",
       "name": "ENSIM tester",
-      "total_value": 18390.07,
+      "total_value": 18310.3,
+      "baseline": false
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
+      "total_value": 18274.08,
+      "baseline": false
+    },
+    {
+      "id": "ismail_achibat",
+      "name": "Ismail Achibat",
+      "total_value": 18222.31,
+      "baseline": false
+    },
+    {
+      "id": "aziz",
+      "name": "Bel Hadj Salah",
+      "total_value": 18150.21,
       "baseline": false
     },
     {
       "id": "random_buyer",
       "name": "random_buyer",
-      "total_value": 18293.03,
+      "total_value": 18134.06,
       "baseline": true
-    },
-    {
-      "id": "aziz",
-      "name": "Bel Hadj Salah",
-      "total_value": 18147.21,
-      "baseline": false
     },
     {
       "id": "random_seller",
@@ -130,13 +130,13 @@
     {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
-      "total_value": 17908.55,
+      "total_value": 17776.01,
       "baseline": false
     },
     {
       "id": "lodesthard",
       "name": "Gabriel Brault",
-      "total_value": 17513.45,
+      "total_value": 17123.14,
       "baseline": false
     }
   ]
