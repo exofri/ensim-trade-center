@@ -1,136 +1,136 @@
 {
-  "generated_at": "2026-12-21T01:45:35Z",
+  "generated_at": "2026-12-21T08:15:20Z",
   "leaderboard": [
     {
       "id": "taharachedi",
       "name": "Taha Rachedi",
-      "total_value": 24343.38,
+      "total_value": 24798.69,
       "baseline": false
     },
     {
       "id": "gaspard",
       "name": "Gaspard Bourdas Rougeault",
-      "total_value": 24176.11,
+      "total_value": 24576.48,
       "baseline": false
     },
     {
       "id": "mayahamdy",
       "name": "Maya Hamdy",
-      "total_value": 22464.28,
+      "total_value": 22815.26,
       "baseline": false
     },
     {
       "id": "paul_transon",
       "name": "Paul Transon",
-      "total_value": 22280.36,
+      "total_value": 22687.87,
       "baseline": false
     },
     {
       "id": "eric-lefebvre",
       "name": "Eric Lefebvre",
-      "total_value": 22140.23,
+      "total_value": 22540.88,
       "baseline": false
     },
     {
       "id": "baha_affes",
       "name": "Baha Eddine Affes",
-      "total_value": 21677.96,
+      "total_value": 22061.18,
       "baseline": false
     },
     {
       "id": "franck",
       "name": "Franck Nana Talom",
-      "total_value": 21535.27,
+      "total_value": 22025.4,
       "baseline": false
     },
     {
       "id": "joel",
       "name": "Joel Tchinda Tapa",
-      "total_value": 21392.42,
+      "total_value": 21758.65,
       "baseline": false
     },
     {
       "id": "molivier",
       "name": "Mateo Olivier",
-      "total_value": 21163.24,
+      "total_value": 21470.44,
       "baseline": false
     },
     {
       "id": "omar-elmoujahid",
       "name": "Omar El-Moujahid",
-      "total_value": 20949.35,
-      "baseline": false
-    },
-    {
-      "id": "salmazaime",
-      "name": "Salma Zaime",
-      "total_value": 20842.59,
+      "total_value": 21316.48,
       "baseline": false
     },
     {
       "id": "e2606220",
       "name": "Oumayma Brahmi",
-      "total_value": 20815.32,
+      "total_value": 21081.85,
+      "baseline": false
+    },
+    {
+      "id": "salmazaime",
+      "name": "Salma Zaime",
+      "total_value": 20973.15,
       "baseline": false
     },
     {
       "id": "clement",
       "name": "Clement Moquereau",
-      "total_value": 20301.63,
+      "total_value": 20701.04,
       "baseline": false
     },
     {
       "id": "adamhassen",
       "name": "Adam Hassen",
-      "total_value": 20082.78,
-      "baseline": false
-    },
-    {
-      "id": "random_trader",
-      "name": "random_trader",
-      "total_value": 19418.75,
-      "baseline": true
-    },
-    {
-      "id": "hendzormati",
-      "name": "Hend Zormati",
-      "total_value": 19183.02,
+      "total_value": 20468.3,
       "baseline": false
     },
     {
       "id": "ismail_achibat",
       "name": "Ismail Achibat",
-      "total_value": 19165.05,
+      "total_value": 19638.99,
+      "baseline": false
+    },
+    {
+      "id": "random_trader",
+      "name": "random_trader",
+      "total_value": 19573.86,
+      "baseline": true
+    },
+    {
+      "id": "hendzormati",
+      "name": "Hend Zormati",
+      "total_value": 19502.92,
       "baseline": false
     },
     {
       "id": "random_buyer",
       "name": "random_buyer",
-      "total_value": 19005.52,
+      "total_value": 19319.39,
       "baseline": true
-    },
-    {
-      "id": "tester",
-      "name": "ENSIM tester",
-      "total_value": 18840.8,
-      "baseline": false
     },
     {
       "id": "lodesthard",
       "name": "Gabriel Brault",
-      "total_value": 18781.56,
+      "total_value": 19206.07,
+      "baseline": false
+    },
+    {
+      "id": "tester",
+      "name": "ENSIM tester",
+      "total_value": 18925.87,
       "baseline": false
     },
     {
       "id": "warren",
       "name": "Warren Samir Betchem Ngon",
-      "total_value": 18443.45,
+      "total_value": 18680.88,
       "baseline": false
     },
     {
       "id": "aziz",
       "name": "Bel Hadj Salah",
-      "total_value": 18101.8,
+      "total_value": 18159.52,
       "baseline": false
     },
     {
